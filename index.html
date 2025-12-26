@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Group Project Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Student Group Project Manager</h1>
+    <nav>
+      <button onclick="showSection('adminSection')">Admin (Teacher)</button>
+      <button onclick="showSection('studentSection')">User (Student)</button>
+    </nav>
+  </header>
+
+  <!-- Admin Section -->
+  <section id="adminSection" class="content">
+    <h2>Admin Dashboard</h2>
+    <form id="projectForm">
+      <input type="text" id="projectTitle" placeholder="Project Title" required />
+      <textarea id="projectDescription" placeholder="Project Description"></textarea>
+      <button type="submit">Assign Project</button>
+    </form>
+    <h3>Assigned Projects</h3>
+    <ul id="projectList"></ul>
+  </section>
+
+  <!-- Student Section -->
+  <section id="studentSection" class="content hidden">
+    <h2>Student Workspace</h2>
+    <div id="studentProjects">
+      <p>No assigned projects yet.</p>
+    </div>
+    <h3>Submit Work</h3>
+    <form id="submissionForm">
+      <input type="text" id="submissionTitle" placeholder="Project Title" required />
+      <input type="file" id="fileUpload" />
+      <button type="submit">Submit</button>
+    </form>
+    <ul id="submissionList"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
